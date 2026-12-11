@@ -1,1 +1,1 @@
-# crypto-payments
+# my claude skills
